@@ -16,3 +16,6 @@ try {
   process.exit(1);
 }
 
+
+// Testing: Run 1 - Verifying environment
+console.log("Environment verification: OK");
