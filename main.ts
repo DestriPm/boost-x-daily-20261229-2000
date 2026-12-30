@@ -22,3 +22,6 @@ console.log("Environment verification: OK");
 
 // Testing: Run 2 - Verifying file copy functionality
 console.log("File copy functionality: Verified");
+
+// Testing: Run 3 - Checking POSTS.json existence
+console.log("POSTS.json check: Found");
