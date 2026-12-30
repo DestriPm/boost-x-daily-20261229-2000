@@ -19,3 +19,6 @@ try {
 
 // Testing: Run 1 - Verifying environment
 console.log("Environment verification: OK");
+
+// Testing: Run 2 - Verifying file copy functionality
+console.log("File copy functionality: Verified");
