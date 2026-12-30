@@ -34,3 +34,4 @@ console.log("Integration check: Successful");
 // Testing: Explanation - Proceeding with bundling.
 // Comment: Verification of repository structure.
 // Comment: Verification of licensing.
+// Comment: Verification of badge compliance.
